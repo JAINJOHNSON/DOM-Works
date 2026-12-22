@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator_style.css">
+</head>
+<body>
+
+    <div class="grid-container">
+
+        <input type="text"  id="screen">
+
+        <button class="item" value="clear" onclick="clearBox()">AC</button>
+        <button class="item" value="del" onclick="backSpace()">DEL</button>
+        <button class="item" value="%" onclick="livescreen(event)">%</button>
+        <button class="item" value="/" onclick="livescreen(event)">/</button>
+        <button class="item" value="7" onclick="livescreen(event)">7</button>
+        <button class="item" value="8" onclick="livescreen(event)">8</button>
+        <button class="item" value="9" onclick="livescreen(event)">9</button>
+        <button class="item" value="*" onclick="livescreen(event)">*</button>
+        <button class="item" value="4" onclick="livescreen(event)">4</button>
+        <button class="item" value="5" onclick="livescreen(event)">5</button>
+        <button class="item" value="6" onclick="livescreen(event)">6</button>
+        <button class="item" value="-" onclick="livescreen(event)">-</button>
+        <button class="item" value="1" onclick="livescreen(event)">1</button>
+        <button class="item" value="2" onclick="livescreen(event)">2</button>
+        <button class="item" value="3" onclick="livescreen(event)">3</button>
+        <button class="item" value="+" onclick="livescreen(event)">+</button>
+        <button class="item" value="0" onclick="livescreen(event)">0</button>
+        <button class="item" value="." onclick="livescreen(event)">.</button>
+        <button class="item" value="=" onclick="evaluateExpression()">=</button>
+
+
+    </div>
+    
+</body>
+<script src="calculator_scripts,js"></script>
+</html>

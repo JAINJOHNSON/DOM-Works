@@ -1,0 +1,31 @@
+
+function livescreen(event){
+
+    let screen = document.querySelector("#screen")
+
+    screen.value += event.target.value
+
+}
+
+function clearBox(){
+
+    document.querySelector("#screen").value = ""
+
+}
+
+function evaluateExpression(){
+
+    let curExpr = document.querySelector("#screen").value
+
+    let result = eval(curExpr)
+
+    document.querySelector("#screen").value = result
+
+}
+
+function backSpace(){
+
+    let curValue = document.querySelector("#screen").value
+
+    document.querySelector("#screen").value = curValue.slice(0,-1)
+}
